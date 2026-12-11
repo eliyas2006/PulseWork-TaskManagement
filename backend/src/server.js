@@ -111,7 +111,14 @@ mongoose.connect(normalizeMongoUrl(mongoUrl)).then(()=>{
     server.listen(port, host, ()=>{
         logger.info(`API running at http://${host}:${port}`);
     });
-}).catch((error)=>{
-    logger.error("Could not start the application", { error: error.message });
-    process.exit(1)
-})
+}).catch((error) => {
+    logger.error("Could not start the application", {
+        errorName: error.name,
+        error: error.message,
+        cause: error.cause?.message,
+        code: error.code,
+        reason: error.reason?.message
+    });
+
+    process.exit(1);
+});

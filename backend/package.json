@@ -3,12 +3,14 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand",
-    "dev": "node --watch --env-file=.env src/server.js",
-    "start": "node --env-file-if-exists=.env src/server.js",
-    "gemini-test": "node --env-file=.env ai/gemini-test.js"
-  },
+  
+"scripts": {
+  "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand",
+  "dev": "node --watch --env-file=.env src/bootstrap.js",
+  "start": "node --env-file-if-exists=.env src/bootstrap.js",
+  "gemini-test": "node --env-file=.env ai/gemini-test.js"
+}
+,
   "keywords": [],
   "author": "",
   "license": "ISC",
