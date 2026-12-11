@@ -10,10 +10,10 @@ jobs:
     runs-on : ubuntu-latest
 
     steps:
-       -name: I need to Print something
-       run: echo 'I am printing it via the github actions'
+      - name: I need to Print something
+        run: echo 'I am printing it via the github actions'
 
-    steps:
-       -name: I can make CI checks 
-       run: echo 'CI validations goes here'
+    
+      - name: I can make CI checks 
+        run: echo 'CI validations goes here'
 
