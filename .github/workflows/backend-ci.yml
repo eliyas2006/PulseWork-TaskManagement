@@ -5,6 +5,10 @@ on:
     branches:
       - main
 
+env:
+  MONGO_URL: mongodb+srv://eliyasjahaber_db_user:eliyas@cluster0.wmbjmzl.mongodb.net/PulseWorksAI?retryWrites=true&w=majority
+  JWT_SECRET: some-random-long-string
+
 jobs:
   backend-test:
     runs-on: ubuntu-latest
